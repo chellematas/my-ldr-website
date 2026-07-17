@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 3rd Month of Love ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:
+    linear-gradient(135deg,#8B0000,#450000);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Floating hearts */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#ffcccc;
+    animation:float 10s linear infinite;
+    opacity:.7;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:80px;
+    color:#ffd700;
+}
+
+.hero p{
+    margin:20px;
+    font-size:22px;
+}
+
+.btn{
+    padding:15px 35px;
+    border-radius:50px;
+    background:#ffd700;
+    color:#8B0000;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 0 25px #ffd700;
+}
+
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#ffd700;
+}
+
+
+/* Glass cards */
+
+.card{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 10px 40px rgba(0,0,0,.3);
+}
+
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:20px;
+    transition:.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+.caption{
+    text-align:center;
+    margin-top:10px;
+}
+
+
+/* Letter */
+
+.letter{
+    background:#fff8e7;
+    color:#700000;
+    border-radius:20px;
+    padding:40px;
+    min-height:300px;
+    font-family:'Great Vibes',cursive;
+    font-size:35px;
+}
+
+
+/* Timeline */
+
+.timeline{
+    border-left:3px solid #ffd700;
+    padding-left:30px;
+}
+
+.timeline div{
+    margin-bottom:30px;
+}
+
+
+/* Reasons */
+
+.reasons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.reason:hover{
+    transform:translateY(-10px);
+}
+
+
+/* Countdown */
+
+.countdown{
+    text-align:center;
+    font-size:40px;
+}
+
+
+/* Music */
+
+audio{
+    width:100%;
+}
+
+
+/* Envelope */
+
+.envelope{
+    text-align:center;
+    font-size:100px;
+    cursor:pointer;
+}
+
+.hidden-message{
+    display:none;
+    text-align:center;
+    font-size:30px;
+    color:#ffd700;
+}
+
+
+@media(max-width:600px){
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.title{
+    font-size:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div>
+
+<h1>Happy 3rd Month of Love, My Love! ❤️</h1>
+
+
+<!-- MUSIC -->
+
+<section>
+
+<p2 class="title">
+This song always reminds me of you. It became part of our story. Play it first before you click “Open Here” 🎵❤️
+</p2>
+
+
+<audio controls>
+
+<!-- Replace your song file -->
+
+<source src="song\Jolianne, Arthur Nery  Palayo Sa Mundo (Official Lyric Video).mp3">
+
+</audio>
+
+
+</section>
+
+
+
+<p>
+To My Favorite Person ❤️<br>
+Distance only makes my love for you stronger.
+</p>
+
+<a href="#memories" class="btn">
+Open Here
+</a>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+<!-- MEMORY GALLERY -->
+
+<section id="memories">
+
+<h2 class="title">
+Our Memories 📸
+</h2>
+
+
+<div class="gallery">
+
+
+<!-- Replace photos here -->
+
+<div class="card">
+<img src="images\My Favorite Moment.jpg">
+<p class="caption">
+My favorite moment ❤️
+</p>
+</div>
+
+
+<div class="card">
+<img src="images\Your Favorite Moment.jpg">
+<p class="caption">
+Your Favorite Moment ❤️
+</p>
+</div>
+
+
+<div class="card">
+<img src="images\Forever with you.jpg">
+<p class="caption">
+Forever with you ❤️
+</p>
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- LETTER -->
+
+<section>
+
+<h2 class="title">
+A Letter For You 💌
+</h2>
+
+
+<div class="letter">
+
+<p id="typing"></p>
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- TIMELINE -->
+
+<section>
+
+<h2 class="title">
+Our Story 🕰️
+</h2>
+
+
+<div class="timeline">
+
+
+<div class="card">
+<h3>The Day We Met ❤️</h3>
+<p>
+Hindi ko inexpect na yung reply mo sa story ko, yun na pala yung start ng story natin hahaha parang nagiging cringe na ako lab ah hahaha anyways haha Sa pagpapansin mo sakin during this time hahah, araw araw na tayong magkausap until na di natin pansin na naging parte na tayo ng isat isa. So far naman, ang dami na nating napagchismisan ? haha napagdaan kahit magkalayo tayo, pero mas lalo lang akong naging sure sayo na ikaw yung gusto kong piliin araw araw. Thank you lab for being my peace, my comfort at pinakamagandang bagay na nangyari sakin ❤️
+</p>
+</div>
+
+
+<div class="card">
+<h3>Our First Call ☎️</h3>
+<p>
+I rememebr before, sobrang hesitant pa akong makipag-video call sayo kasi hindi naman talaga ako sanay makipagusap sa guy nang nakavideo call. Mas comfortable talaga ako sa chat. Pero in a long run, napapayag mo rin ako 😆 Kung napansin mo sa first video call natin, medyo awkward at nahihiya pa talaga ako kasi hindi ako sanay. Pero now, parang anytime na lang tayo magka video call, at sobrang normal na lang satin hahah Happy lang me kung gaano kalaki yung pinagbago natin since then hehe ❤️
+</p>
+</div>
+
+
+<div class="card">
+<h3>Our First "I Love You" 💕</h3>
+<p>
+Hindi ko sure kung nasabi ko na to sayo before, pero ilang days ko talagang pinag-isipan kung paano ako mag "I love you" sayo 😂 Nagtatanong pa ako sa mga workmates ko kung pano ko sabihin. May naisip ako na ways pano sabihin, tapos nung kinuwento ko sa kanila, sabi nila sobrang cringe at jejemon daw. HAHAHA 😭 Kaya ending, sinabi ko na lang sayo in the simplest way possible. Sobrang random pa kaya feeling ko hindi mo talaga inexpect. Tanda ko pa yung reaction mo nun eh, parang hindi mo rin alam kung ano i-reresponse mo. Until now, natatawa pa rin ako kapag naaalala ko yung 1st attempt ko sana AHAHAHHA
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- REASONS -->
+
+<section>
+
+<h2 class="title">
+Reasons Why I Love You ❤️
+</h2>
+
+
+<div class="reasons">
+
+
+<div class="card reason">
+❤️ Your kindness
+</div>
+
+
+<div class="card reason">
+❤️ The way you see life
+</div>
+
+
+<div class="card reason">
+❤️ Your patience
+</div>
+
+
+<div class="card reason">
+❤️ Your smile
+</div>
+
+
+<div class="card reason">
+❤️ The way you love me
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- COUNTDOWN -->
+
+<section>
+
+
+<h2 class="title">
+Until We Meet ✈️
+</h2>
+
+
+<div class="countdown" id="countdown">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- END -->
+
+<section>
+
+
+<h2 class="title">
+Forever Yours 💖
+</h2>
+
+
+<div class="envelope" onclick="openLetter()">
+
+💌
+
+</div>
+
+
+<p class="hidden-message" id="message">
+
+No matter how many miles separate us,
+you'll always have my heart.
+I love you forever. ❤️
+
+</p>
+
+
+</section>
+
+
+
+
+<script>
+
+
+/* EDIT YOUR LOVE LETTER HERE */
+
+let message = `
+Hi Kevy, My love ❤️
+
+Happy 3rd month of love natin. Thank you for always choosing me, for loving me at sa pag-stay mo kahit hindi madali ang LDR. Kahit anlayo layo natin sa isat isa, never mong pinaramdam na nag-iisa ako. Nasabi ko na rin sayo kagabi at sasabihin ko ulit dito hehe Gusto ko pa ring sabihin na im praying na lagi tayong i-guide ni God sa bawat decision na gagawin natin and lead us to the path thats best for our future together
+
+Thank you lab for all your efforts. You always make me feel so special and so loved. Hindi ko akalaing maeexperience ko pa pala tong ganitong klaseng pagmamahal, lalo na malapit na akong mag30 HAHAHAHAH 🥹
+Thank you for always being consistent, for never making me question how you feel and for choosing me every day. Sobrang thankful ako to have you. I can't wait sa araw na hindi lang tayo sa screen magkikita at hindi na kita need ma-miss araw-araw. Kapag dumating na yung araw na magkasama na tayo, pipiliin at mamahalin pa rin kita.
+
+Happy 3rd monthsary, my love. To more months, more memories and more answered prayers together. I love you so so much and i moss youuu 🥹🥹💕🤍
+
+I love you forever. ❤️
+`;
+
+let index=0;
+
+
+function typing(){
+
+if(index < message.length){
+
+document.getElementById("typing").innerHTML += message.charAt(index);
+
+index++;
+
+setTimeout(typing,50);
+
+}
+
+}
+
+typing();
+
+
+
+
+
+/* CHANGE YOUR MEET DATE HERE */
+
+let meetDate = new Date("November 12, 2027").getTime();
+
+
+setInterval(function(){
+
+let now=new Date().getTime();
+
+let distance=meetDate-now;
+
+
+let days=Math.floor(distance/(1000*60*60*24));
+
+let hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+let minutes=Math.floor((distance%(1000*60*60))/(1000*60));
+
+let seconds=Math.floor((distance%(1000*60))/1000);
+
+
+document.getElementById("countdown").innerHTML =
+days+" Days "+hours+" Hours "+minutes+" Minutes "+seconds+" Seconds";
+
+
+},1000);
+
+
+
+
+
+function openLetter(){
+
+document.getElementById("message").style.display="block";
+
+}
+
+
+
+
+/* Floating hearts animation */
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=Math.random()*30+10+"px";
+
+document.body.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},10000);
+
+
+},500);
+
+
+
+</script>
+
+
+</body>
+</html>
